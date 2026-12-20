@@ -236,6 +236,127 @@ section {
     font-size: 17px;
 }
 
+/*journey section*/
+.journey{
+    min-height: 100vh;
+    padding: 110px 8%;
+    background: 
+    radial-gradient(
+        circle at 15% 50%,
+        rgba(40, 123, 255, 0.12),
+        transparent 40%
+    );
+}
+
+.journey-content{
+    max-width: 1000px;
+    margin: auto;
+}
+
+.journey h2{
+    font-size: 55px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.journey h2 span{
+    color: #99ff55;
+    text-shadow: 0 0 20PX #c8ff00;
+}
+
+.journey-intro{
+    color: #d918bc;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 60px;
+}
+
+/*timeline part inside the journey*/
+.timeline{
+    position: relative;
+    padding-left: 45px;
+}
+
+/*vertival line of the time line*/
+.timeline::before{
+    content: "";
+    position: absolute;
+    left: 9px;
+    top: 5px;
+    width: 3px;
+    height: 95%;
+    background: linear-gradient(
+        to bottom,
+        #8500FF,
+        #287BFF,
+        transparent
+    );
+
+    box-shadow: 0 0 15px #8500FF;
+}
+
+/*timeline item part*/
+.timeline-item{
+    position: relative;
+    margin-bottom: 40px;
+}
+
+/*glowing dot*/
+.timeline-dot{
+    position: absolute;
+    left: -43px;
+    top: 25px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #B98AFF;
+    border: 3px solid #8500FF;
+    box-shadow: 
+    0 0 10px #8500FF,
+    0 0 25px #287BFF;
+}
+
+/*time card*/
+.timeline-card{
+    padding: 20px;
+    background: rgba(35, 20, 75, 0.35);
+    border: 1px solid rgba(168, 85, 255, 0,4);
+    box-shadow: 
+      0 5px 25px rgba(133, 0, 255, 0.08);
+    border-radius: 28px;
+    backdrop-filter: blur(15px);
+    transition: 0.3s ease;
+}
+
+/*year part*/
+.timeline-date{
+    color: #fff955;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+/*title for timeline card h3*/
+.timeline-card h3{
+    margin: 15px 0;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+/*description of timeline p*/
+.timeline-card p{
+    color: #B9B5CC;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/*hover effect*/
+.timeline-card:hover{
+    transform: translateX(10px);
+    border-color: #A855FF;
+    box-shadow: 0 0 25px rgba(133, 0, 255, 0.25);
+}
+
 /* SKILLS */
 
 .skills-grid {
